@@ -2,6 +2,7 @@
 
 This repo is currently in use by Taylor Darneille and Timm Schoenborn for the SEI 10/11 Pumpkin Smashers cohort. Reach out to them on Slack for more info.
 
+This repo and its contents are ***only*** for use by General Assembly staff, faculty, students, and alumni.
 
 ***
 
