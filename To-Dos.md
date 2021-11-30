@@ -3,7 +3,7 @@
 
 ---
 
-- [ ] find login to gitbook to update wdi items to SEI and add schedule
+- [ ] redo simple react calc lab instructions (in state section)
 - [ ] add recent example projects
 - [ ] QA project specs markdowns
 - [ ] add python implementation code-along content for DS&A (only linked lists have it atm)
