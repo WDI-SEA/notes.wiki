@@ -8,6 +8,7 @@
 - [ ] QA project specs markdowns
 - [ ] add python implementation code-along content for DS&A (only linked lists have it atm)
 - [ ] Revamp post-cohort resources
+    * a [recent post cohort resource doc](https://github.com/SEI-SEA-1-25/SEI-125-Post-Cohort-Resources) that might be helpful
 - [ ] Update readme with current curriculum plan
 - [ ] Update prework link in readme.md
 - [x] Break Installfest md into different mds for each unit
